@@ -23,7 +23,7 @@
                 <input type="text" name="name" value="{{ old('name') }}" 
                     class="w-full px-4 py-3 rounded-lg border @error('name') border-red-500 @else border-gray-300 @enderror focus:ring-2 focus:ring-blue-500 outline-none transition"
                     placeholder="Minimal 5, Maksimal 80 huruf" required>
-                <p class="text-[10px] text-gray-400 mt-1 uppercase italic">Length: 5-80 characters</p>
+                <p class="text-[10px] text-gray-400 mt-1 uppercase italic">5-80 characters</p>
                 @error('name') <p class="text-red-500 text-xs mt-1">{{ $message }}</p> @enderror
             </div>
 

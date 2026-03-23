@@ -36,7 +36,7 @@
 
         <div class="mt-8 pt-6 border-t border-gray-100">
             <p class="text-xs text-gray-400 uppercase tracking-widest font-medium">
-                Final Project LnT Back-End 2026
+                &copy; PT ChipiChapa.
             </p>
         </div>
     </div>

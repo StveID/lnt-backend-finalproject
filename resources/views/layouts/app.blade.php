@@ -72,7 +72,7 @@
     </main>
 
     <footer class="bg-white border-t border-gray-200 py-6 text-center">
-        <p class="text-sm text-gray-400">© 2026 PT ChipiChapa Retail. Built for BNCC Final Project.</p>
+        <p class="text-sm text-gray-400">© PT ChipiChapa Retail.</p>
     </footer>
 
 </body>

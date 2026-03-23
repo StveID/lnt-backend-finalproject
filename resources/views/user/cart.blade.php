@@ -63,7 +63,7 @@
                         <textarea name="address" rows="3" required
                             class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 outline-none transition text-sm"
                             placeholder="Enter full address (10-100 characters)">{{ old('address') }}</textarea>
-                        <p class="text-[10px] text-gray-400 mt-1 uppercase italic">Required : 10-100 characters</p>
+                        <p class="text-[10px] text-gray-400 mt-1 uppercase italic">10-100 characters</p>
                     </div>
 
                     <div>

@@ -33,7 +33,6 @@
                         {{ $cat->name }}
                     </td>
                     <td class="px-6 py-4 text-center">
-                        {{-- Assuming a products relationship is defined in Category model --}}
                         <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-blue-100 text-blue-800">
                             {{ $cat->products_count ?? $cat->products->count() }} Items
                         </span>
@@ -62,12 +61,6 @@
                 @endforelse
             </tbody>
         </table>
-    </div>
-
-    <div class="mt-6 p-4 bg-blue-50 border border-blue-100 rounded-lg">
-        <p class="text-xs text-blue-700 leading-relaxed">
-            <strong>Note:</strong> Per Pak Raja's requirement, ensure at least one category exists before adding items. Categories are defined as <code>required strings</code> in the database.
-        </p>
     </div>
 </div>
 @endsection

@@ -60,7 +60,7 @@
                         </form>
                     @else
                         <div class="w-full bg-gray-100 text-gray-400 font-bold py-3 rounded-xl text-center cursor-not-allowed italic text-sm border border-gray-200">
-                            Barang sudah habis, silakan tunggu hingga barang di-restock ulang
+                            This product is currently out of stock. Please wait until it is restocked.
                         </div>
                     @endif
                 </div>
